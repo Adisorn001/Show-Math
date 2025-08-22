@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio ของฉัน</title>
+  <!-- ฟอนต์ Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* รีเซ็ต */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Prompt', sans-serif;
+      line-height: 1.6;
+      background: #f5f6fa;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+      animation: fadeInDown 1s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 600;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.3rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd369;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h2 {
+      margin-bottom: 25px;
+      border-left: 6px solid #2575fc;
+      padding-left: 12px;
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    /* การ์ดผลงาน */
+    .works {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .btn:hover {
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+
+    /* Animation */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ส่วนหัว -->
+  <header>
+    <h1>ผลงานของฉัน</h1>
+    <p>Web Developer | Designer | Creator</p>
+    <a href="#contact" class="btn">ติดต่อฉัน</a>
+  </header>
+
+  <!-- เมนู -->
+  <nav>
+    <a href="#about">เกี่ยวกับฉัน</a>
+    <a href="#works">ผลงาน</a>
+    <a href="#contact">ติดต่อ</a>
+  </nav>
+
+  <!-- เกี่ยวกับ -->
+  <section id="about">
+    <h2>เกี่ยวกับฉัน</h2>
+    <p>สวัสดีครับ ฉันชื่อ ... เป็นนักพัฒนาเว็บไซต์ที่ชื่นชอบการสร้างเว็บที่ทั้งสวยและใช้งานง่าย 
+    ฉันมีความสนใจในด้านการออกแบบ การเขียนโปรแกรม และ UX/UI Design</p>
+  </section>
+
+  <!-- ผลงาน -->
+  <section id="works">
+    <h2>ผลงาน</h2>
+    <div class="works">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Project 1">
+        <h3>Project 1</h3>
+        <p>เว็บไซต์ร้านค้าออนไลน์ที่สวยงามและใช้งานง่าย</p>
+        <a href="project.html" class="btn">ดูรายละเอียด</a>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Project 2">
+        <h3>Project 2</h3>
+        <p>แอพพลิเคชันจัดการงานที่ช่วยเพิ่มประสิทธิภาพ</p>
+        <a href="project.html" class="btn">ดูรายละเอียด</a>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Project 3">
+        <h3>Project 3</h3>
+        <p>เว็บไซต์ Portfolio ส่วนตัว</p>
+        <a href="project.html" class="btn">ดูรายละเอียด</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ติดต่อ -->
+  <section id="contact">
+    <h2>ติดต่อ</h2>
+    <p>📧 Email: kkp1304586l@gmail.com</p>
+    <p>📱 โทร: 080-xxx-xxxx</p>
+    <a href="#" class="btn">ดาวน์โหลด Resume</a>
+  </section>
+
+  <!-- ท้ายเว็บ -->
+  <footer>
+    <p>© 2025 My Portfolio | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
